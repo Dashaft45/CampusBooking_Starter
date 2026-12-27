@@ -1,0 +1,11 @@
+@'
+target/
+out/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log 
+'@ | Set-Content -Encoding UTF8 .gitignore
+
